@@ -1,0 +1,6 @@
+{
+  "name": "Neeraj Mathematics Academy",
+  "description": "Premium mathematics coaching institute for Class 11th, 12th, JEE, and NDA in Madhunagar, Agra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
